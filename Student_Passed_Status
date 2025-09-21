@@ -1,0 +1,17 @@
+# Determining Student Passed Status
+
+# Input data 
+nama = input("Enter student name: ")
+nilai = float(input("Enter student grade: "))
+
+# Menentukan nilai kelulusan
+if nilai >= 70:
+    status = "Pass"
+else:
+    status = "Fail"
+
+# Output
+print("\n--- Student Result ---")
+print("Name   :", nama)
+print("Grade  :", nilai)
+print("Status :", status)
